@@ -27,7 +27,7 @@ function! s:hooks.on_source(bundle)
         \]
     let g:deoplete#omni#input_patterns.jsp = ['[^. \t0-9]\.\w*']
     let g:deoplete#ignore_sources = {}
-    "let g:deoplete#ignore_sources._ = ['javacomplete2']
+    let g:deoplete#ignore_sources._ = ['javacomplete2']
     inoremap <expr><C-h> deoplete#mappings#smart_close_popup()."\<C-h>"
     inoremap <expr><BS> deoplete#mappings#smart_close_popup()."\<C-h>"
 endfunction
